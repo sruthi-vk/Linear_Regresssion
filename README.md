@@ -20,6 +20,10 @@ Project File
 
 - Linear_Regression.py
 
+## Output Graph
+
+![Linear Regression Graph](Linear_regression_graph.png.png)
+
 Author
 
 Sruthi V
